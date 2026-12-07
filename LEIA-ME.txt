@@ -9,5 +9,5 @@ Logo e icones (panela de pressao com brilho, fundo amarelo):
 - apple-touch-icon.png: icone quando salvam o site na tela do iPhone
 - img/og-image.jpg: 1200x630, usada no compartilhamento (WhatsApp, Facebook)
 
-Endereco do site: https://wandersonmk.github.io/panelas/ (GitHub Pages).
+Endereco do site: https://rl-consertos.vercel.app/ (Vercel, projeto rl-consertos no time Agzap).
 Se mudar de endereco, troque esse endereco nas tags og:url, og:image, canonical e no bloco ld+json do index.html.
