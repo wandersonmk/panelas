@@ -1,4 +1,13 @@
-﻿Site Reginaldo Panelas
+﻿Site RL Consertos (antes chamado Reginaldo Panelas)
 Origem: Artifact no claude.ai (https://claude.ai/artifact/YMGTLTFWSt4yfDe6j6HiB1), versao 1795568825-1918, copiado em 06/12/2026.
 Para ver: abra index.html no navegador (precisa de internet so para as fontes do Google).
-Pasta img: 16 fotos usadas no site.
+Pasta img: 16 fotos usadas no site + og-image.jpg (imagem que aparece ao compartilhar o link no WhatsApp).
+
+Logo e icones (panela de pressao com brilho, fundo amarelo):
+- favicon.svg: desenho original da logo (base para todos os outros)
+- favicon.ico, icon-192.png, icon-512.png: icone da aba e do celular
+- apple-touch-icon.png: icone quando salvam o site na tela do iPhone
+- img/og-image.jpg: 1200x630, usada no compartilhamento (WhatsApp, Facebook)
+
+Endereco do site: https://wandersonmk.github.io/panelas/ (GitHub Pages).
+Se mudar de endereco, troque esse endereco nas tags og:url, og:image, canonical e no bloco ld+json do index.html.
